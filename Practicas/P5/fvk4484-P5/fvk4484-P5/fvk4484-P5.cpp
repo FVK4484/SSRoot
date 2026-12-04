@@ -18,7 +18,7 @@ static void ListaFlujos(const char* ruta);
 
 static Dbg dbg(true);
 
-int main(int argc, char* argv[])
+int mainSesion1(int argc, char* argv[])
 {
 	setlocale(LC_ALL, "Spanish"); // Necesita #include <locale.h>
 	dbg.CheckError(argc < 2 || argc > 4, 1, "Número de argumentos incorrecto.\n");

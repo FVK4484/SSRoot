@@ -16,5 +16,6 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="fvk4484-P5.cpp" />
+    <ClCompile Include="P5s2.cpp" />
   </ItemGroup>
 </Project>

@@ -3,7 +3,7 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <LocalDebuggerEnvironment>PATH=$(AAComm)bin\sslib\x64;%PATH%</LocalDebuggerEnvironment>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
-    <LocalDebuggerCommandArguments>/verificar C:\tmp\P4S2\prueba.txt</LocalDebuggerCommandArguments>
-    <LocalDebuggerCommandArgumentsHistory>C:\tmp\P4S2\nota.txt:oculto|C:\tmp\P4S2\prueba1000000.dat|/sellar C:\tmp\P4S2\prueba1000000.dat|/verificar C:\tmp\P4S2\prueba1000000.dat|/verificar C:\tmp\P4S2\prueba.txt|</LocalDebuggerCommandArgumentsHistory>
+    <LocalDebuggerCommandArguments>/linea C:\tmp\P4S2\prueba1000000.dat 6756</LocalDebuggerCommandArguments>
+    <LocalDebuggerCommandArgumentsHistory>C:\tmp\P4S2\prueba1000000.dat|/sellar C:\tmp\P4S2\prueba1000000.dat|/verificar C:\tmp\P4S2\prueba1000000.dat|/verificar C:\tmp\P4S2\prueba.txt|/linea C:\tmp\P4S2\prueba1000000.dat 6756|</LocalDebuggerCommandArgumentsHistory>
   </PropertyGroup>
 </Project>
