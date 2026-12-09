@@ -91,12 +91,12 @@ namespace ss {
 			// Lanza el proceso. Ejemplo de paso de parámetro por referencia en C++
 			if (LanzaProceso(comando, hProceso)) {
 				//Bloquea hasta que termine el programa lanzado
-				WaitForSingleObject(hProceso, 0);
+				WaitForSingleObject(hProceso, INFINITE);
 				// Terminó: obtiene el código de salida
 				GetExitCodeProcess(hProceso, &exitCode);
 				if (exitCode != 0)
 				{
-					dbg.CheckError("Compilación incorrecta en la solución %s (%d).\n", rutaArchivo, exitCode);
+					dbg.CheckError(true, "Compilación incorrecta en la solución %s (%d).\n", rutaArchivo, exitCode);
 					return -3;
 				}
 				else
