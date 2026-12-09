@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "T06_Servidor\\T06_Servidor.vcxproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "T06_Cliente\\T06_Cliente.vcxproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
