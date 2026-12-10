@@ -15,7 +15,7 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
     <LocalDebuggerCommandArguments>pruebaP1.bin 1 16 test</LocalDebuggerCommandArguments>
-    <LocalDebuggerEnvironment>PATH=$(Path);$(AAComm)bin\sslib\$(PlatformTarget)</LocalDebuggerEnvironment>
+    <LocalDebuggerEnvironment>PATH=$(AAComm)bin\sslib\x64;%PATH%</LocalDebuggerEnvironment>
     <LocalDebuggerCommandArgumentsHistory>prueba.bin 2 16 test|/u|prueba.binn 1 16 test|prueba.bin 1 16 test|pruebaP1.bin 1 16 test|</LocalDebuggerCommandArgumentsHistory>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">

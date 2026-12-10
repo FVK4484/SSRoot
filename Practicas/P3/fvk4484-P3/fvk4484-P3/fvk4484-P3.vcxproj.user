@@ -3,6 +3,7 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <LocalDebuggerCommandArguments>$(SolutionDir)</LocalDebuggerCommandArguments>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
-    <LocalDebuggerCommandArgumentsHistory>C:\SSRoot\_priv\Practicas\P3\fvk4484-P3\|</LocalDebuggerCommandArgumentsHistory>
+    <LocalDebuggerCommandArgumentsHistory>pruebaP1.bin 1 16 test|pruebaP1.bin 4 16 test|C:\SSRoot\_priv\_utils\_docs\P1 pruebaP1.bin 1 16 test|C:\SSRoot\_priv\_utils\_docs\P1 pruebaP1.bin 4 16 test|C:\SSRoot\_priv\Practicas\P3\fvk4484-P3\|</LocalDebuggerCommandArgumentsHistory>
+    <LocalDebuggerEnvironment>PATH=$(AAComm)bin\sslib\x64;%PATH%</LocalDebuggerEnvironment>
   </PropertyGroup>
 </Project>
