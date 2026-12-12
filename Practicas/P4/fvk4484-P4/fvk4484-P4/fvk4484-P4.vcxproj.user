@@ -4,7 +4,8 @@
     <LocalDebuggerWorkingDirectory>$(ProjectDir)</LocalDebuggerWorkingDirectory>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
     <LocalDebuggerEnvironment>PATH=$(AAComm)bin\sslib\x64;%PATH%</LocalDebuggerEnvironment>
-    <LocalDebuggerCommandArguments>C:\tmp\P4S2\prueba1.dat</LocalDebuggerCommandArguments>
-    <LocalDebuggerCommandArgumentsHistory>..|/prueba|C:\tmp\P4S2\prueba1.dat|</LocalDebuggerCommandArgumentsHistory>
+    <LocalDebuggerCommandArguments>
+    </LocalDebuggerCommandArguments>
+    <LocalDebuggerCommandArgumentsHistory>..|/prueba|C:\tmp\P4S2\prueba1.dat|prueba1.dat 2 16 test|</LocalDebuggerCommandArgumentsHistory>
   </PropertyGroup>
 </Project>
